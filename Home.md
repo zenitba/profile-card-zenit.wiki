@@ -14,4 +14,3 @@ ik heb het gemaakt met codepen omdat ik codepen prettiger vindt om mee te werken
 ik ben heel blij met de eindresultaat hert is precies wat ik wou.
 
 
-![Schermafbeelding 2022-09-09 om 10 24 18](https://user-images.githubusercontent.com/112856019/189308084-f4a98236-bd4b-4f40-8a16-d740e19c1253.png)
