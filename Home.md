@@ -1,7 +1,10 @@
 Welcome to the profile-card-zenith wiki!
 
+https://codepen.io/your-work?grid_type=grid
 
-Dit is mijn alle eerste code dus ik had wat moeite ermee.![image](https://user-images.githubusercontent.com/112856019/189307286-325a1c90-da01-40ce-830d-dc387411c2c0.png)
+Dit is mijn alle eerste code dus ik had wat moeite ermee.
+
+![Schermafbeelding 2022-09-09 om 10 50 30](https://user-images.githubusercontent.com/112856019/189311646-15e2e64a-df3d-4892-88ac-4783a20480e2.png)
 
 
 Dit is mijn sketch. Ik wil 2 kaarten hebben met foto's van mijzelf en met een hover wat informatie over mij en wat ik uiteindelijk wil bereiken.
